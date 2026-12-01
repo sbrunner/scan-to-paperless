@@ -59,8 +59,8 @@ torchvision = { version = "0.29.2", optional = true }
 # Pinned to the versions required by the `cuda-toolkit` dependency of `torch`, without these pins
 # Poetry resolves two different versions for the same package and `poetry export` then generates a
 # requirements file that `pip` cannot install (duplicate conflicting `==` constraints on Linux).
-nvidia-cublas = { version = "13.10.1.6", optional = true, markers = "platform_system == \"Linux\"" }
-nvidia-cuda-nvrtc = { version = "13.5.37", optional = true, markers = "platform_system == \"Linux\"" }
+nvidia-cublas = { version = "13.4.1.3", optional = true, markers = "platform_system == \"Linux\"" }
+nvidia-cuda-nvrtc = { version = "13.2.86", optional = true, markers = "platform_system == \"Linux\"" }
 
 [tool.poetry.extras]
 process = ["scikit-image", "opencv-contrib-python-headless", "deskew", "pypdf", "pyzbar", "reportlab", "weasyprint", "cffi", "pikepdf", "zxing-cpp", "matplotlib", "Jinja2", "natsort", "nbformat", "requests", "asyncinotify", "transformers", "torch", "torchvision", "nvidia-cublas", "nvidia-cuda-nvrtc"]
