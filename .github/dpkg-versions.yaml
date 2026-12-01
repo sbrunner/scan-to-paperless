@@ -7,7 +7,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/binutils: 2.46-3ubuntu2.1
   ubuntu_26_04/binutils-common: 2.46-3ubuntu2.1
   ubuntu_26_04/bsdutils: 1:2.41.3-3ubuntu2.2
-  ubuntu_26_04/ca-certificates: 20260816ubuntu0.26.04.2
+  ubuntu_26_04/ca-certificates: 20261130ubuntu0.26.04.1
   ubuntu_26_04/ca-certificates-java: 20260311ubuntu0.26.04.2
   ubuntu_26_04/coreutils: 9.5-1ubuntu2+0.0.0~ubuntu25
   ubuntu_26_04/coreutils-from-uutils: 0.0.0~ubuntu25
@@ -94,7 +94,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
   ubuntu_26_04/libduktape207: 2.7.0+tests-0ubuntu4
   ubuntu_26_04/libelf1t64: 0.194-4
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.3
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.4
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libffi8: 3.5.2-4
   ubuntu_26_04/libfontconfig1: 2.17.1-3ubuntu1
@@ -190,8 +190,8 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libreadline8t64: 8.3-4
   ubuntu_26_04/librtmp1: 2.4+20151223.gitfa8646d.1-3
   ubuntu_26_04/libsane-common: 1.4.0-1ubuntu1
-  ubuntu_26_04/libsasl2-2: 2.1.28+dfsg1-9ubuntu3
-  ubuntu_26_04/libsasl2-modules-db: 2.1.28+dfsg1-9ubuntu3
+  ubuntu_26_04/libsasl2-2: 2.1.28+dfsg1-9ubuntu3.1
+  ubuntu_26_04/libsasl2-modules-db: 2.1.28+dfsg1-9ubuntu3.1
   ubuntu_26_04/libseccomp2: 2.6.0-2ubuntu5
   ubuntu_26_04/libselinux1: 3.9-4build1
   ubuntu_26_04/libsemanage-common: 3.9-1build1
@@ -202,7 +202,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libsm6: 2:1.2.6-1build1
   ubuntu_26_04/libsmartcols1: 2.41.3-3ubuntu2.2
   ubuntu_26_04/libsnmp-base: 5.9.4+dfsg-2ubuntu3.1
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.3
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.7
@@ -338,7 +338,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/binutils: 2.46-3ubuntu2.1
   ubuntu_26_04/binutils-common: 2.46-3ubuntu2.1
   ubuntu_26_04/bsdutils: 1:2.41.3-3ubuntu2.2
-  ubuntu_26_04/ca-certificates: 20260816ubuntu0.26.04.2
+  ubuntu_26_04/ca-certificates: 20261130ubuntu0.26.04.1
   ubuntu_26_04/ca-certificates-java: 20260311ubuntu0.26.04.2
   ubuntu_26_04/coreutils: 9.5-1ubuntu2+0.0.0~ubuntu25
   ubuntu_26_04/coreutils-from-uutils: 0.0.0~ubuntu25
@@ -425,7 +425,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
   ubuntu_26_04/libduktape207: 2.7.0+tests-0ubuntu4
   ubuntu_26_04/libelf1t64: 0.194-4
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.3
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.4
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libffi8: 3.5.2-4
   ubuntu_26_04/libfontconfig1: 2.17.1-3ubuntu1
@@ -521,8 +521,8 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libreadline8t64: 8.3-4
   ubuntu_26_04/librtmp1: 2.4+20151223.gitfa8646d.1-3
   ubuntu_26_04/libsane-common: 1.4.0-1ubuntu1
-  ubuntu_26_04/libsasl2-2: 2.1.28+dfsg1-9ubuntu3
-  ubuntu_26_04/libsasl2-modules-db: 2.1.28+dfsg1-9ubuntu3
+  ubuntu_26_04/libsasl2-2: 2.1.28+dfsg1-9ubuntu3.1
+  ubuntu_26_04/libsasl2-modules-db: 2.1.28+dfsg1-9ubuntu3.1
   ubuntu_26_04/libseccomp2: 2.6.0-2ubuntu5
   ubuntu_26_04/libselinux1: 3.9-4build1
   ubuntu_26_04/libsemanage-common: 3.9-1build1
@@ -533,7 +533,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libsm6: 2:1.2.6-1build1
   ubuntu_26_04/libsmartcols1: 2.41.3-3ubuntu2.2
   ubuntu_26_04/libsnmp-base: 5.9.4+dfsg-2ubuntu3.1
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.3
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.7
