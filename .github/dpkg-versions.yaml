@@ -159,7 +159,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libmount1: 2.41.3-3ubuntu2.2
   ubuntu_26_04/libncursesw6: 6.6+20251231-1
   ubuntu_26_04/libnettle8t64: 3.10.2-1
-  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.2
+  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.3
   ubuntu_26_04/libnpth0t64: 1.8-3build1
   ubuntu_26_04/libnspr4: 2:4.38.2-1ubuntu1
   ubuntu_26_04/libnss3: 2:3.120-1ubuntu2.2
@@ -490,7 +490,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libmount1: 2.41.3-3ubuntu2.2
   ubuntu_26_04/libncursesw6: 6.6+20251231-1
   ubuntu_26_04/libnettle8t64: 3.10.2-1
-  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.2
+  ubuntu_26_04/libnghttp2-14: 1.68.0-2ubuntu0.3
   ubuntu_26_04/libnpth0t64: 1.8-3build1
   ubuntu_26_04/libnspr4: 2:4.38.2-1ubuntu1
   ubuntu_26_04/libnss3: 2:3.120-1ubuntu2.2
