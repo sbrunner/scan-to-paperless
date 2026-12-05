@@ -1,0 +1,5 @@
+misconfigurations:
+  - id: AVD-DS-0002
+    paths:
+      - Dockerfile
+    statement: The image intentionally runs as root to access the scanner devices and the bind-mounted folders
