@@ -115,7 +115,8 @@ RUN --mount=type=cache,target=/var/lib/apt/lists \
         libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64 \
         libpango-1.0-0 libcairo2 libxfixes3 libxshmfence1 libxxf86vm1 \
         libxcb-shm0 libxcb-dri3-0 libxcb-glx0 libegl1 libgl1 \
-        libgtk-3-0t64 libgdk-pixbuf-2.0-0 libnss3 libnspr4
+        libgtk-3-0t64 libgdk-pixbuf-2.0-0 libnss3 libnspr4 \
+        unzip
 
 COPY . ./
 
