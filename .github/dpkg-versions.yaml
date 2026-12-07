@@ -128,7 +128,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libhogweed6t64: 3.10.2-1
   ubuntu_26_04/libhwy1t64: 1.3.0-2
   ubuntu_26_04/libice6: 2:1.1.1-1build1
-  ubuntu_26_04/libicu78: 78.2-2ubuntu1
+  ubuntu_26_04/libicu78: 78.2-2ubuntu1.1
   ubuntu_26_04/libidn12: 1.43-2ubuntu0.26.04.1
   ubuntu_26_04/libidn2-0: 2.3.8-4build1
   ubuntu_26_04/libijs-0.35: 0.35-16
@@ -239,9 +239,9 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libxt6t64: 1:1.2.1-1.3build1
   ubuntu_26_04/libxxhash0: 0.8.3-2build1
   ubuntu_26_04/libzbar0t64: 0.23.93-9ubuntu1
-  ubuntu_26_04/libzstd1: 1.5.7+dfsg-3
+  ubuntu_26_04/libzstd1: 1.5.7+dfsg-3ubuntu0.1
   ubuntu_26_04/login: 1:4.16.0-2+really2.41.3-3ubuntu2.4
-  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3
+  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3.1
   ubuntu_26_04/logsave: 1.47.2-3ubuntu4
   ubuntu_26_04/lsb-release: 12.1-2build1
   ubuntu_26_04/mawk: 1.3.4.20260129-1
@@ -255,7 +255,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/openssl-provider-legacy: 3.5.5-1ubuntu3.8
   ubuntu_26_04/optipng: 7.9.1+ds-2build1
   ubuntu_26_04/packagekit: 1.3.4-3ubuntu1.1
-  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3
+  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.1
   ubuntu_26_04/pdftk-java: 3.3.3-2build1
   ubuntu_26_04/perl: 5.40.1-7ubuntu0.5
   ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.5
@@ -459,7 +459,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libhogweed6t64: 3.10.2-1
   ubuntu_26_04/libhwy1t64: 1.3.0-2
   ubuntu_26_04/libice6: 2:1.1.1-1build1
-  ubuntu_26_04/libicu78: 78.2-2ubuntu1
+  ubuntu_26_04/libicu78: 78.2-2ubuntu1.1
   ubuntu_26_04/libidn12: 1.43-2ubuntu0.26.04.1
   ubuntu_26_04/libidn2-0: 2.3.8-4build1
   ubuntu_26_04/libijs-0.35: 0.35-16
@@ -570,9 +570,9 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libxt6t64: 1:1.2.1-1.3build1
   ubuntu_26_04/libxxhash0: 0.8.3-2build1
   ubuntu_26_04/libzbar0t64: 0.23.93-9ubuntu1
-  ubuntu_26_04/libzstd1: 1.5.7+dfsg-3
+  ubuntu_26_04/libzstd1: 1.5.7+dfsg-3ubuntu0.1
   ubuntu_26_04/login: 1:4.16.0-2+really2.41.3-3ubuntu2.4
-  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3
+  ubuntu_26_04/login.defs: 1:4.17.4-2ubuntu3.1
   ubuntu_26_04/logsave: 1.47.2-3ubuntu4
   ubuntu_26_04/lsb-release: 12.1-2build1
   ubuntu_26_04/mawk: 1.3.4.20260129-1
@@ -586,7 +586,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/openssl-provider-legacy: 3.5.5-1ubuntu3.8
   ubuntu_26_04/optipng: 7.9.1+ds-2build1
   ubuntu_26_04/packagekit: 1.3.4-3ubuntu1.1
-  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3
+  ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.1
   ubuntu_26_04/pdftk-java: 3.3.3-2build1
   ubuntu_26_04/perl: 5.40.1-7ubuntu0.5
   ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.5
