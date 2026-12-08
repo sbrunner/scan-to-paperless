@@ -94,7 +94,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
   ubuntu_26_04/libduktape207: 2.7.0+tests-0ubuntu4
   ubuntu_26_04/libelf1t64: 0.194-4
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.4
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.5
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libffi8: 3.5.2-4
   ubuntu_26_04/libfontconfig1: 2.17.1-3ubuntu1
@@ -163,7 +163,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libnpth0t64: 1.8-3build1
   ubuntu_26_04/libnspr4: 2:4.38.2-1ubuntu1
   ubuntu_26_04/libnss3: 2:3.120-1ubuntu2.2
-  ubuntu_26_04/libopenjp2-7: 2.5.4-1ubuntu0.1
+  ubuntu_26_04/libopenjp2-7: 2.5.4-1ubuntu0.2
   ubuntu_26_04/libp11-kit0: 0.26.2-2
   ubuntu_26_04/libpackagekit-glib2-18: 1.3.4-3ubuntu1.1
   ubuntu_26_04/libpam-modules: 1.7.0-5ubuntu3.2
@@ -425,7 +425,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
   ubuntu_26_04/libduktape207: 2.7.0+tests-0ubuntu4
   ubuntu_26_04/libelf1t64: 0.194-4
-  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.4
+  ubuntu_26_04/libexpat1: 2.7.4-1ubuntu0.5
   ubuntu_26_04/libext2fs2t64: 1.47.2-3ubuntu4
   ubuntu_26_04/libffi8: 3.5.2-4
   ubuntu_26_04/libfontconfig1: 2.17.1-3ubuntu1
@@ -494,7 +494,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libnpth0t64: 1.8-3build1
   ubuntu_26_04/libnspr4: 2:4.38.2-1ubuntu1
   ubuntu_26_04/libnss3: 2:3.120-1ubuntu2.2
-  ubuntu_26_04/libopenjp2-7: 2.5.4-1ubuntu0.1
+  ubuntu_26_04/libopenjp2-7: 2.5.4-1ubuntu0.2
   ubuntu_26_04/libp11-kit0: 0.26.2-2
   ubuntu_26_04/libpackagekit-glib2-18: 1.3.4-3ubuntu1.1
   ubuntu_26_04/libpam-modules: 1.7.0-5ubuntu3.2
