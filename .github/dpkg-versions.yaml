@@ -13,11 +13,11 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/coreutils-from-uutils: 0.0.0~ubuntu25
   ubuntu_26_04/cpp: 4:15.2.0-5ubuntu1
   ubuntu_26_04/dash: 0.5.12-12ubuntu3
-  ubuntu_26_04/dbus: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-bin: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-daemon: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-session-bus-common: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-system-bus-common: 1.16.2-2ubuntu4
+  ubuntu_26_04/dbus: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-bin: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-daemon: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-session-bus-common: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-system-bus-common: 1.16.2-2ubuntu4.1
   ubuntu_26_04/debconf: 1.5.92
   ubuntu_26_04/debianutils: 5.23.2build1
   ubuntu_26_04/default-jre-headless: 2:1.25-77
@@ -72,9 +72,9 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libbrotli1: 1.2.0-3ubuntu0.1
   ubuntu_26_04/libbsd0: 0.12.2-2build2
   ubuntu_26_04/libbz2-1.0: 1.0.8-6ubuntu0.1
-  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.7
-  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.7
-  ubuntu_26_04/libc6: 2.43-2ubuntu2.7
+  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc6: 2.43-2ubuntu2.8
   ubuntu_26_04/libcairo2: 1.18.4-3
   ubuntu_26_04/libcap-ng0: 0.8.5-4build5
   ubuntu_26_04/libcap2: 1:2.75-10ubuntu2
@@ -84,12 +84,12 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libcommons-parent-java: 56-1build1
   ubuntu_26_04/libcrypt-dev: 1:4.5.1-1
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
-  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.3
+  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.5
   ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libdatrie1: 0.2.14-1
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
-  ubuntu_26_04/libdbus-1-3: 1.16.2-2ubuntu4
+  ubuntu_26_04/libdbus-1-3: 1.16.2-2ubuntu4.1
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
   ubuntu_26_04/libduktape207: 2.7.0+tests-0ubuntu4
@@ -123,8 +123,8 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libgssapi-krb5-2: 1.22.1-2ubuntu4.3
   ubuntu_26_04/libgstreamer1.0-0: 1.28.2-1ubuntu0.1
   ubuntu_26_04/libharfbuzz0b: 12.3.2-2
-  ubuntu_26_04/libheif-plugin-aomdec: 1.21.2-3ubuntu0.7
-  ubuntu_26_04/libheif1: 1.21.2-3ubuntu0.7
+  ubuntu_26_04/libheif-plugin-aomdec: 1.21.2-3ubuntu0.8
+  ubuntu_26_04/libheif1: 1.21.2-3ubuntu0.8
   ubuntu_26_04/libhogweed6t64: 3.10.2-1
   ubuntu_26_04/libhwy1t64: 1.3.0-2
   ubuntu_26_04/libice6: 2:1.1.1-1build1
@@ -344,11 +344,11 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/coreutils-from-uutils: 0.0.0~ubuntu25
   ubuntu_26_04/cpp: 4:15.2.0-5ubuntu1
   ubuntu_26_04/dash: 0.5.12-12ubuntu3
-  ubuntu_26_04/dbus: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-bin: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-daemon: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-session-bus-common: 1.16.2-2ubuntu4
-  ubuntu_26_04/dbus-system-bus-common: 1.16.2-2ubuntu4
+  ubuntu_26_04/dbus: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-bin: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-daemon: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-session-bus-common: 1.16.2-2ubuntu4.1
+  ubuntu_26_04/dbus-system-bus-common: 1.16.2-2ubuntu4.1
   ubuntu_26_04/debconf: 1.5.92
   ubuntu_26_04/debianutils: 5.23.2build1
   ubuntu_26_04/default-jre-headless: 2:1.25-77
@@ -403,9 +403,9 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libbrotli1: 1.2.0-3ubuntu0.1
   ubuntu_26_04/libbsd0: 0.12.2-2build2
   ubuntu_26_04/libbz2-1.0: 1.0.8-6ubuntu0.1
-  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.7
-  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.7
-  ubuntu_26_04/libc6: 2.43-2ubuntu2.7
+  ubuntu_26_04/libc-bin: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc-gconv-modules-extra: 2.43-2ubuntu2.8
+  ubuntu_26_04/libc6: 2.43-2ubuntu2.8
   ubuntu_26_04/libcairo2: 1.18.4-3
   ubuntu_26_04/libcap-ng0: 0.8.5-4build5
   ubuntu_26_04/libcap2: 1:2.75-10ubuntu2
@@ -415,12 +415,12 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libcommons-parent-java: 56-1build1
   ubuntu_26_04/libcrypt-dev: 1:4.5.1-1
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
-  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.3
+  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.5
   ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libdatrie1: 0.2.14-1
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
-  ubuntu_26_04/libdbus-1-3: 1.16.2-2ubuntu4
+  ubuntu_26_04/libdbus-1-3: 1.16.2-2ubuntu4.1
   ubuntu_26_04/libdebconfclient0: 0.280ubuntu1
   ubuntu_26_04/libdeflate0: 1.23-2ubuntu1
   ubuntu_26_04/libduktape207: 2.7.0+tests-0ubuntu4
@@ -454,8 +454,8 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libgssapi-krb5-2: 1.22.1-2ubuntu4.3
   ubuntu_26_04/libgstreamer1.0-0: 1.28.2-1ubuntu0.1
   ubuntu_26_04/libharfbuzz0b: 12.3.2-2
-  ubuntu_26_04/libheif-plugin-aomdec: 1.21.2-3ubuntu0.7
-  ubuntu_26_04/libheif1: 1.21.2-3ubuntu0.7
+  ubuntu_26_04/libheif-plugin-aomdec: 1.21.2-3ubuntu0.8
+  ubuntu_26_04/libheif1: 1.21.2-3ubuntu0.8
   ubuntu_26_04/libhogweed6t64: 3.10.2-1
   ubuntu_26_04/libhwy1t64: 1.3.0-2
   ubuntu_26_04/libice6: 2:1.1.1-1build1
