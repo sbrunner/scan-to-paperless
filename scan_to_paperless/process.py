@@ -2843,7 +2843,7 @@ async def async_main() -> None:
             dsn=os.environ["SENTRY_DSN"],
             integrations=[LoggingIntegration(), AsyncioIntegration()],
             traces_sample_rate=1.0,
-            profiles_sample_rate=1.0,
+            profile_session_sample_rate=1.0,
         )
 
     parser = argparse.ArgumentParser("Process the scanned documents.")
