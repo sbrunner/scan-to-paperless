@@ -315,7 +315,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/systemd: 259.5-0ubuntu3.4
   ubuntu_26_04/systemd-sysv: 259.5-0ubuntu3.4
   ubuntu_26_04/sysvinit-utils: 3.15-5ubuntu1
-  ubuntu_26_04/tar: 1.35+dfsg-4ubuntu0.4
+  ubuntu_26_04/tar: 1.35+dfsg-4ubuntu0.5
   ubuntu_26_04/tesseract-ocr: 5.5.0-1build1
   ubuntu_26_04/tesseract-ocr-deu: 1:4.1.0-2build1
   ubuntu_26_04/tesseract-ocr-eng: 1:4.1.0-2build1
@@ -646,7 +646,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/systemd: 259.5-0ubuntu3.4
   ubuntu_26_04/systemd-sysv: 259.5-0ubuntu3.4
   ubuntu_26_04/sysvinit-utils: 3.15-5ubuntu1
-  ubuntu_26_04/tar: 1.35+dfsg-4ubuntu0.4
+  ubuntu_26_04/tar: 1.35+dfsg-4ubuntu0.5
   ubuntu_26_04/tesseract-ocr: 5.5.0-1build1
   ubuntu_26_04/tesseract-ocr-afr: 1:4.1.0-2build1
   ubuntu_26_04/tesseract-ocr-all: 5.5.0-1build1
