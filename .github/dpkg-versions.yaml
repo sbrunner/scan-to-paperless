@@ -84,7 +84,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libcommons-parent-java: 56-1build1
   ubuntu_26_04/libcrypt-dev: 1:4.5.1-1
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
-  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.5
+  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.6
   ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libdatrie1: 0.2.14-1
@@ -415,7 +415,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libcommons-parent-java: 56-1build1
   ubuntu_26_04/libcrypt-dev: 1:4.5.1-1
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
-  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.5
+  ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.6
   ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
   ubuntu_26_04/libdatrie1: 0.2.14-1
