@@ -4,8 +4,8 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/apt: 3.2.1ubuntu0.1
   ubuntu_26_04/base-passwd: 3.6.8
   ubuntu_26_04/bash: 5.3-2ubuntu1
-  ubuntu_26_04/binutils: 2.46-3ubuntu2.1
-  ubuntu_26_04/binutils-common: 2.46-3ubuntu2.1
+  ubuntu_26_04/binutils: 2.46-3ubuntu2.2
+  ubuntu_26_04/binutils-common: 2.46-3ubuntu2.2
   ubuntu_26_04/bsdutils: 1:2.41.3-3ubuntu2.4
   ubuntu_26_04/ca-certificates: 20261130ubuntu0.26.04.1
   ubuntu_26_04/ca-certificates-java: 20260311ubuntu0.26.04.2
@@ -58,7 +58,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libapparmor1: 5.0.0~beta1-0ubuntu7
   ubuntu_26_04/libappstream5: 1.1.2-1
   ubuntu_26_04/libapt-pkg7.0: 3.2.1ubuntu0.1
-  ubuntu_26_04/libarchive13t64: 3.8.5-1ubuntu2.3
+  ubuntu_26_04/libarchive13t64: 3.8.5-1ubuntu2.4
   ubuntu_26_04/libassuan9: 3.0.2-2build1
   ubuntu_26_04/libatomic1: 16-20260322-1ubuntu1.1
   ubuntu_26_04/libattr1: 1:2.5.2-4ubuntu0.1
@@ -171,9 +171,9 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libpam-runtime: 1.7.0-5ubuntu3.2
   ubuntu_26_04/libpam-systemd: 259.5-0ubuntu3.4
   ubuntu_26_04/libpam0g: 1.7.0-5ubuntu3.2
-  ubuntu_26_04/libpango-1.0-0: 1.57.0-1
-  ubuntu_26_04/libpangocairo-1.0-0: 1.57.0-1
-  ubuntu_26_04/libpangoft2-1.0-0: 1.57.0-1
+  ubuntu_26_04/libpango-1.0-0: 1.57.0-1ubuntu0.1
+  ubuntu_26_04/libpangocairo-1.0-0: 1.57.0-1ubuntu0.1
+  ubuntu_26_04/libpangoft2-1.0-0: 1.57.0-1ubuntu0.1
   ubuntu_26_04/libpaper2: 2.2.5-0.3maysync1
   ubuntu_26_04/libpcre2-8-0: 10.46-1ubuntu0.1
   ubuntu_26_04/libpcsclite1: 2.4.1-1
@@ -335,8 +335,8 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/apt: 3.2.1ubuntu0.1
   ubuntu_26_04/base-passwd: 3.6.8
   ubuntu_26_04/bash: 5.3-2ubuntu1
-  ubuntu_26_04/binutils: 2.46-3ubuntu2.1
-  ubuntu_26_04/binutils-common: 2.46-3ubuntu2.1
+  ubuntu_26_04/binutils: 2.46-3ubuntu2.2
+  ubuntu_26_04/binutils-common: 2.46-3ubuntu2.2
   ubuntu_26_04/bsdutils: 1:2.41.3-3ubuntu2.4
   ubuntu_26_04/ca-certificates: 20261130ubuntu0.26.04.1
   ubuntu_26_04/ca-certificates-java: 20260311ubuntu0.26.04.2
@@ -389,7 +389,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libapparmor1: 5.0.0~beta1-0ubuntu7
   ubuntu_26_04/libappstream5: 1.1.2-1
   ubuntu_26_04/libapt-pkg7.0: 3.2.1ubuntu0.1
-  ubuntu_26_04/libarchive13t64: 3.8.5-1ubuntu2.3
+  ubuntu_26_04/libarchive13t64: 3.8.5-1ubuntu2.4
   ubuntu_26_04/libassuan9: 3.0.2-2build1
   ubuntu_26_04/libatomic1: 16-20260322-1ubuntu1.1
   ubuntu_26_04/libattr1: 1:2.5.2-4ubuntu0.1
@@ -502,9 +502,9 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libpam-runtime: 1.7.0-5ubuntu3.2
   ubuntu_26_04/libpam-systemd: 259.5-0ubuntu3.4
   ubuntu_26_04/libpam0g: 1.7.0-5ubuntu3.2
-  ubuntu_26_04/libpango-1.0-0: 1.57.0-1
-  ubuntu_26_04/libpangocairo-1.0-0: 1.57.0-1
-  ubuntu_26_04/libpangoft2-1.0-0: 1.57.0-1
+  ubuntu_26_04/libpango-1.0-0: 1.57.0-1ubuntu0.1
+  ubuntu_26_04/libpangocairo-1.0-0: 1.57.0-1ubuntu0.1
+  ubuntu_26_04/libpangoft2-1.0-0: 1.57.0-1ubuntu0.1
   ubuntu_26_04/libpaper2: 2.2.5-0.3maysync1
   ubuntu_26_04/libpcre2-8-0: 10.46-1ubuntu0.1
   ubuntu_26_04/libpcsclite1: 2.4.1-1
