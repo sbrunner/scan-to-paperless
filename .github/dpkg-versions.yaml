@@ -85,8 +85,8 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libcrypt-dev: 1:4.5.1-1
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
   ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.6
-  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
-  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
+  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.9
+  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.9
   ubuntu_26_04/libdatrie1: 0.2.14-1
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
   ubuntu_26_04/libdbus-1-3: 1.16.2-2ubuntu4.1
@@ -177,7 +177,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libpaper2: 2.2.5-0.3maysync1
   ubuntu_26_04/libpcre2-8-0: 10.46-1ubuntu0.1
   ubuntu_26_04/libpcsclite1: 2.4.1-1
-  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/libpixman-1-0: 0.46.4-1
   ubuntu_26_04/libpng16-16t64: 1.6.57-1ubuntu0.1
   ubuntu_26_04/libpolkit-agent-1-0: 127-2ubuntu1.1
@@ -257,9 +257,9 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/packagekit: 1.3.4-3ubuntu1.1
   ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.2
   ubuntu_26_04/pdftk-java: 3.3.3-2build1
-  ubuntu_26_04/perl: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/perl: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/pinentry-curses: 1.3.2-3ubuntu1
   ubuntu_26_04/pngquant: 2.18.0-1build3
   ubuntu_26_04/polkitd: 127-2ubuntu1.1
@@ -416,8 +416,8 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libcrypt-dev: 1:4.5.1-1
   ubuntu_26_04/libcrypt1: 1:4.5.1-1
   ubuntu_26_04/libcups2t64: 2.4.16-1ubuntu1.6
-  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.8
-  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.8
+  ubuntu_26_04/libcurl3t64-gnutls: 8.18.0-1ubuntu2.9
+  ubuntu_26_04/libcurl4t64: 8.18.0-1ubuntu2.9
   ubuntu_26_04/libdatrie1: 0.2.14-1
   ubuntu_26_04/libdb5.3t64: 5.3.28+dfsg2-10ubuntu1
   ubuntu_26_04/libdbus-1-3: 1.16.2-2ubuntu4.1
@@ -508,7 +508,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libpaper2: 2.2.5-0.3maysync1
   ubuntu_26_04/libpcre2-8-0: 10.46-1ubuntu0.1
   ubuntu_26_04/libpcsclite1: 2.4.1-1
-  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/libperl5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/libpixman-1-0: 0.46.4-1
   ubuntu_26_04/libpng16-16t64: 1.6.57-1ubuntu0.1
   ubuntu_26_04/libpolkit-agent-1-0: 127-2ubuntu1.1
@@ -588,9 +588,9 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/packagekit: 1.3.4-3ubuntu1.1
   ubuntu_26_04/passwd: 1:4.17.4-2ubuntu3.2
   ubuntu_26_04/pdftk-java: 3.3.3-2build1
-  ubuntu_26_04/perl: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.6
-  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.6
+  ubuntu_26_04/perl: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-base: 5.40.1-7ubuntu0.7
+  ubuntu_26_04/perl-modules-5.40: 5.40.1-7ubuntu0.7
   ubuntu_26_04/pinentry-curses: 1.3.2-3ubuntu1
   ubuntu_26_04/pngquant: 2.18.0-1build3
   ubuntu_26_04/polkitd: 127-2ubuntu1.1
