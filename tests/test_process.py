@@ -893,6 +893,32 @@ async def test_empty() -> None:
 
 # @pytest.mark.skip(reason="for test")
 @pytest.mark.asyncio
+async def test_not_empty_spaced_lines() -> None:
+    """Test that a page with spaced-out lines detected as separate boxes is not empty."""
+    init_test()
+    root_folder = Path("/results/spaced-lines")
+    await root_folder.mkdir(parents=True, exist_ok=True)
+    image = np.full((3508, 2480, 3), 255, dtype=np.uint8)
+    for line in range(10):
+        y = 400 + line * 300
+        image[y : y + 20, 200:800] = 0
+    source_path = root_folder / "source.png"
+    assert cv2.imwrite(str(source_path), image)
+    config = {
+        "args": {
+            "level": {"value": True},
+            "mask": {"auto_mask": {"sam3": {"enabled": False}}},
+        },
+    }
+    step = {"sources": [str(source_path)]}
+    step = await process.transform(config, step, "/tmp/test-config.yaml", root_folder)  # noqa: S108
+    assert len(step["sources"]) == 1
+    assert step["name"] == "finalize"
+    shutil.rmtree(root_folder)
+
+
+# @pytest.mark.skip(reason="for test")
+@pytest.mark.asyncio
 @pytest.mark.flaky(reruns=1)
 @pytest.mark.parametrize(
     ("test", "args"),
