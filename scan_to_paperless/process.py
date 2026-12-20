@@ -1199,8 +1199,15 @@ async def find_contours(
     context: process_utils.Context,
     name: str,
     config: schema.Contour,
+    min_size_both_dimensions: bool = True,
 ) -> list[tuple[int, int, int, int]]:
-    """Find the contours on an image."""
+    """
+    Find the contours on an image.
+
+    With `min_size_both_dimensions` set to `False` a box bigger than the minimum size
+    on only one of its two dimensions is also kept, like a single text line that is
+    long but not tall.
+    """
     block_size = context.get_px_value(
         config.setdefault("threshold_block_size", schema.THRESHOLD_BLOCK_SIZE_DEFAULT),
     )
@@ -1227,7 +1234,14 @@ async def find_contours(
             thresh_rgb[context.get_index(thresh_rgb)] if jupyter_utils.is_ipython() else thresh,
         )
 
-    return _find_contours_thresh(image, cast("NpNdarrayInt", thresh), context, name, config)
+    return _find_contours_thresh(
+        image,
+        cast("NpNdarrayInt", thresh),
+        context,
+        name,
+        config,
+        min_size_both_dimensions,
+    )
 
 
 def _find_contours_thresh(
@@ -1236,6 +1250,7 @@ def _find_contours_thresh(
     context: process_utils.Context,
     name: str,
     config: schema.Contour,
+    min_size_both_dimensions: bool = True,
 ) -> list[tuple[int, int, int, int]]:
     min_size = context.get_px_value(config.setdefault("min_box_size", schema.MIN_BOX_SIZE_DEFAULT[name]))
     min_black = config.setdefault("min_box_black", schema.MIN_BOX_BLACK_DEFAULT)
@@ -1254,7 +1269,11 @@ def _find_contours_thresh(
 
     for cnt in contours:
         x, y, width, height = cv2.boundingRect(cnt)
-        if width > min_size and height > min_size:
+        if min_size_both_dimensions:
+            size_ok = width > min_size and height > min_size
+        else:
+            size_ok = width > min_size or height > min_size
+        if size_ok:
             contour_image = process_utils.crop_image(
                 image,
                 x,
@@ -1783,6 +1802,9 @@ async def transform(
                 context,
                 "empty",
                 empty_config.setdefault("contour", {}),
+                # On a page with spaced-out lines each line is a separate box that is
+                # long but not tall, such pages are not empty
+                min_size_both_dimensions=False,
             )
             if not contours:
                 print(f"Ignore image with no content: {image}")
