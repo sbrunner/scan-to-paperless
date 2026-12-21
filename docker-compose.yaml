@@ -1,7 +1,8 @@
 services:
   consumer:
     image: sbrunner/scan-to-paperless
-    #    user: ${USER}
+    # The image default user is ubuntu (1000:1000), set the uid:gid of the folders owners if needed
+    #    user: "1000:1000"
     volumes:
       - ~/dsl/paperless/consume-test:/destination
       - ~/dsl/paperless/scan:/source

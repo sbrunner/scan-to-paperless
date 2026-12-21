@@ -103,6 +103,23 @@ docker run --name=scan-to-paperless --restart=unless-stopped --detach \
   sbrunner/scan-to-paperless
 ```
 
+The container runs by default as the non-root user `ubuntu` (uid/gid 1000), so the `source` and
+`consume` folders must be writable by this user. If your folders are owned by another user, as it's
+frequently the case on a Synology, run the container with this user, the image supports any uid/gid:
+
+```bash
+docker run --name=scan-to-paperless --restart=unless-stopped --detach \
+  --user=1026:100 \
+  --volume=${SCAN_FOLDER}:/source \
+  --volume=${CONSUME_FOLDER}:/destination \
+  sbrunner/scan-to-paperless
+```
+
+**Migration note:** the previous versions ran the container as root, then all the files already
+present in the folders are owned by root and can't be processed anymore. After the upgrade, change
+the ownership of both folders once, e.g. with
+`sudo chown --recursive 1026:100 ${SCAN_FOLDER} ${CONSUME_FOLDER}`.
+
 You can set the environment variable `PROGRESS` to `TRUE` to get all the intermediate images.
 
 To stop run:
