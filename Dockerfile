@@ -53,6 +53,7 @@ RUN --mount=type=cache,target=/root/.cache \
     && python3 -m pip install '--only-binary=:all:' --no-binary=python-sane --disable-pip-version-check --no-deps --requirement=/requirements/requirements.txt \
     && python3 -m pip freeze > /requirements.txt \
     && mkdir -p /source /destination /scan-codes \
+    && chown ubuntu:ubuntu /source /destination /scan-codes \
     && apt-get remove --assume-yes build-essential python3-dev libsane-dev \
     && apt-get autoremove --assume-yes
 
@@ -85,7 +86,19 @@ RUN --mount=type=cache,target=/root/.cache \
     && pip freeze --all > /requirements.txt
 
 ENV SCHEMA_BRANCH=master
+
+# Writable paths that do not depend on the runtime user: with `--user=<uid>` and an
+# uid absent from /etc/passwd, Docker may leave HOME unset or point to /.
+ENV HOME=/home/ubuntu \
+    XDG_CONFIG_HOME=/home/ubuntu/.config \
+    HF_HOME=/home/ubuntu/.cache/huggingface \
+    MPLCONFIGDIR=/home/ubuntu/.matplotlib
+
+RUN chmod -R 0777 /home/ubuntu
+
 CMD ["scan-process"]
+
+USER ubuntu
 
 FROM upstream AS tests-node-modules
 
@@ -122,7 +135,11 @@ COPY . ./
 
 FROM base AS all
 
+USER root
+
 RUN --mount=type=cache,target=/var/lib/apt/lists \
     --mount=type=cache,target=/var/cache,sharing=locked \
     apt-get update \
     && apt-get install --assume-yes --no-install-recommends tesseract-ocr-all
+
+USER ubuntu

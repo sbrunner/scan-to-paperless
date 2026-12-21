@@ -4,6 +4,7 @@
 !.bandit.yaml
 !mypy.ini
 !README.md
+!Dockerfile
 !requirements.txt
 !poetry.lock
 !pyproject.toml
