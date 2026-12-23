@@ -509,8 +509,10 @@ async def add_codes(
                     # Create a new PDF with Reportlab
                     new_pdf = PdfReader(packet)
 
-                    page.merge_page(new_pdf.pages[0])
-                output_pdf.add_page(page)
+                    # pypdf 7 requires the page to be attached to the writer before merging
+                    output_pdf.add_page(page).merge_page(new_pdf.pages[0])
+                else:
+                    output_pdf.add_page(page)
 
         if all_codes:
             _LOG.info("%s codes found, create the additional page", len(all_codes))

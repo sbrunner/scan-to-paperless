@@ -1,0 +1,9 @@
+# Ignore the Trivy findings that are accepted for this repository, see:
+# https://trivy.dev/latest/docs/configuration/filtering/#trivyignoreyaml
+misconfigurations:
+  # The container runs the scanning/OCR services as root and is intended to be used as a local
+  # single-user appliance; the migration to a non-root runtime user is tracked separately.
+  - id: DS-0002
+    statement: The image is expected to run as root, the non-root runtime user is tracked separately
+    paths:
+      - Dockerfile
