@@ -141,7 +141,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libjpeg8: 8c-2ubuntu12
   ubuntu_26_04/libjs-sphinxdoc: 8.2.3-12
   ubuntu_26_04/libjson-c5: 0.18+ds-3
-  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.4
+  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.5
   ubuntu_26_04/libk5crypto3: 1.22.1-2ubuntu4.4
   ubuntu_26_04/libkeyutils1: 1.6.3-6ubuntu3
   ubuntu_26_04/libkmod2: 34.2-2ubuntu2
@@ -202,7 +202,7 @@ sbrunner/scan-to-paperless:latest:
   ubuntu_26_04/libsm6: 2:1.2.6-1build1
   ubuntu_26_04/libsmartcols1: 2.41.3-3ubuntu2.4
   ubuntu_26_04/libsnmp-base: 5.9.4+dfsg-2ubuntu3.1
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.7
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.8
@@ -472,7 +472,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libjpeg8: 8c-2ubuntu12
   ubuntu_26_04/libjs-sphinxdoc: 8.2.3-12
   ubuntu_26_04/libjson-c5: 0.18+ds-3
-  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.4
+  ubuntu_26_04/libjxl0.11: 0.11.1-6ubuntu4.5
   ubuntu_26_04/libk5crypto3: 1.22.1-2ubuntu4.4
   ubuntu_26_04/libkeyutils1: 1.6.3-6ubuntu3
   ubuntu_26_04/libkmod2: 34.2-2ubuntu2
@@ -533,7 +533,7 @@ sbrunner/scan-to-paperless:latest-all:
   ubuntu_26_04/libsm6: 2:1.2.6-1build1
   ubuntu_26_04/libsmartcols1: 2.41.3-3ubuntu2.4
   ubuntu_26_04/libsnmp-base: 5.9.4+dfsg-2ubuntu3.1
-  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.5
+  ubuntu_26_04/libsqlite3-0: 3.46.1-9ubuntu0.7
   ubuntu_26_04/libss2: 1.47.2-3ubuntu4
   ubuntu_26_04/libssh2-1t64: 1.11.1-1ubuntu0.26.04.4
   ubuntu_26_04/libssl3t64: 3.5.5-1ubuntu3.8
