@@ -68,12 +68,12 @@ repos:
       - id: copyright
       - id: uv-lock
         additional_dependencies:
-          - uv==0.13.10 # pypi
+          - uv==0.14.0 # pypi
         files: ^\.github/publish/pyproject\.toml$
       - id: workflows-require-timeout
       - id: poetry2-lock
         additional_dependencies:
-          - poetry==2.5.2 # pypi
+          - poetry==2.5.3 # pypi
       - id: canonicalize
       - id: prospector-to-ruff
         additional_dependencies:
@@ -93,12 +93,12 @@ repos:
     hooks:
       - id: prettier
         additional_dependencies:
-          - prettier@3.10.1 # npm
+          - prettier@3.10.3 # npm
           - prettier-plugin-sh@0.20.2 # npm
           - prettier-plugin-toml@4.1.0 # npm
           - '@prettier/plugin-xml@0.12.0' # npm
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
   - repo: https://github.com/python-jsonschema/check-jsonschema
@@ -125,7 +125,7 @@ repos:
           )
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.8
     hooks:
       - id: ruff-format
         args:
@@ -136,7 +136,7 @@ repos:
             |scan_to_paperless/process_schema\.py
           )$
   - repo: https://github.com/prospector-dev/prospector
-    rev: v1.20.1
+    rev: v1.21.0
     hooks:
       - id: prospector
         args:
@@ -158,8 +158,8 @@ repos:
         additional_dependencies:
           - prospector-profile-duplicated==1.12.0 # pypi
           - prospector-profile-utils==1.27.0 # pypi
-          - pylint[spelling]==4.1.4 # pypi
-          - ruff==0.17.6 # pypi
+          - pylint[spelling]==4.2.1 # pypi
+          - ruff==0.17.8 # pypi
       - id: prospector
         args:
           - --direct-tool-stdout
@@ -168,8 +168,8 @@ repos:
           - --profile=utils:pre-commit
         additional_dependencies:
           - prospector-profile-utils==1.27.0 # pypi
-          - ruff==0.17.6 # pypi
-          - pylint[spelling]==4.1.4 # pypi
+          - ruff==0.17.8 # pypi
+          - pylint[spelling]==4.2.1 # pypi
         exclude: |-
           (?x)^(
             scan_to_paperless/config\.py
