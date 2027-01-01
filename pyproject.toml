@@ -63,7 +63,7 @@ jupyter = ["opencv-contrib-python-headless", "deskew", "matplotlib"]
 sane = ["python-sane"]
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
+prospector = { version = "1.21.0", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 prospector-profile-duplicated = "1.12.0"
 prospector-profile-utils = "1.27.0"
 pytest = "9.2.0"
@@ -76,8 +76,8 @@ c2cwsgiutils = { version = "6.2.1", extras = ["test_images"] }
 types-requests = "2.33.0.20261030"
 nbconvert = "7.17.2"
 ipykernel = "7.4.0"
-ruff = "0.17.6"
-pylint = "4.1.4"
+ruff = "0.17.8"
+pylint = "4.2.1"
 
 [tool.poetry-dynamic-versioning]
 enable = true

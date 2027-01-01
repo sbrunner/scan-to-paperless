@@ -1,7 +1,7 @@
 c2cciutils==1.8.1
-poetry==2.5.2
-poetry-dynamic-versioning==1.10.1
+poetry==2.5.3
+poetry-dynamic-versioning==1.10.2
 poetry-plugin-export==1.10.2
-pip==26.3
+pip==26.3.1
 pre-commit==4.7.0
 importlib-metadata<10.2.1
