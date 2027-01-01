@@ -138,5 +138,5 @@ jupyter = ["opencv-contrib-python-headless", "deskew", "matplotlib"]
 sane = ["python-sane"]
 
 [build-system]
-requires = ["poetry-dynamic-versioning[plugin]==1.10.1"]
+requires = ["poetry-dynamic-versioning[plugin]==1.10.2"]
 build-backend = "poetry.core.masonry.api"
