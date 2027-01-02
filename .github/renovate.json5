@@ -27,5 +27,22 @@
       matchBaseBranches: ['master'],
       minimumReleaseAge: '7 days',
     },
+    /**
+     * The exact pins of these NVIDIA packages must match the CUDA requirements of the
+     * used torch version, which Renovate cannot know: they are updated manually together
+     * with torch.
+     */
+    {
+      matchDepNames: ['nvidia-cublas', 'nvidia-cuda-nvrtc'],
+      enabled: false,
+    },
+    /**
+     * OpenCV 5.1 changes the generated masks, which breaks the image comparison tests:
+     * the reference images must be regenerated in a dedicated change before updating.
+     */
+    {
+      matchDepNames: ['opencv-contrib-python-headless'],
+      allowedVersions: '<5.1',
+    },
   ],
 }
